@@ -1,0 +1,226 @@
+# Practice tags. One line per question: file | code | product
+# The file is the main answer of a card (merged duplicates use their first file).
+# Codes and products must be from the lists in _build_private.py (TYPES, PRODUCTS);
+# the build stops and names the line if one is missing or misspelled.
+# The two letters before the dash pick the section, so changing PS-IMP to ST-GRO moves the card.
+
+# ---------- Product sense
+google-2day/product-sense/1-elderly-and-caregivers.md | PS-DES | Open
+google-2day/product-sense/2-airport-travelers.md | PS-DES | Open
+google-2day/product-sense/3-driverless-bus-riders.md | PS-DES | Open
+google-2day/product-sense/4-google-photos-paid-tier.md | PS-FEA | Photos
+google-2day/product-sense/5-map-unmapped-areas.md | PS-FEA | Maps
+google-2day/strategy/9b-youtube-recommendation-algorithm.md | PS-IMP | YouTube
+google/product-sense/alarm-clock-for-kids-in-100-years.md | PS-OBJ | Open
+product-sense/alarm-for-blind.md | PS-OBJ | Open
+google/product-sense/car-bonnet-mirror.md | PS-OBJ | Open
+google/product-sense/city-park-experience.md | PS-DES | Open
+google/google-youtube/design-youtube-from-scratch.md | PS-DES | YouTube
+google/product-sense/encourage-people-to-read-more.md | PS-DES | Open
+google/product-sense/fridge-for-blind-people.md | PS-OBJ | Open
+google/product-sense/garage-door-opener.md | PS-OBJ | Open
+google/google-youtube/gemini-for-college-students.md | PS-FEA | Gemini
+google/google-youtube/google-maps-for-grandparents.md | PS-IMP | Maps
+product-sense/google-maps-improvement.md | PS-IMP | Maps
+google/google-youtube/google-maps-parking.md | PS-FEA | Maps
+google/google-youtube/google-photos-yearly-recap.md | PS-FEA | Photos
+google/product-sense/hotel-lobby-vending-machine.md | PS-OBJ | Open
+google/google-youtube/improve-gmail.md | PS-IMP | Workspace
+google/google-youtube/improve-google-assistant.md | PS-IMP | Gemini
+google/google-youtube/improve-youtube.md | PS-IMP | YouTube
+google/product-sense/microwave-for-children.md | PS-OBJ | Open
+google/product-sense/next-generation-elevator.md | PS-OBJ | Open
+google/product-sense/smart-shoe.md | PS-OBJ | Open
+google/product-sense/smartphone-for-blind-people.md | PS-OBJ | Open
+product-sense/airbnb-bookings.md | PS-IMP | Other tech
+product-sense/billboard-for-google.md | PS-DES | Google other
+product-sense/car-non-tech-feature.md | PS-OBJ | Open
+product-sense/chrome-improvement.md | PS-IMP | Android & Chrome
+product-sense/encourage-voting.md | PS-DES | Open
+product-sense/facebook-antique-marketplace.md | PS-FEA | Meta
+product-sense/facebook-groups.md | PS-IMP | Meta
+product-sense/fridge-for-kids.md | PS-OBJ | Open
+product-sense/headspace-improvement.md | PS-IMP | Other tech
+product-sense/improve-m365-copilot-mobile.md | PS-IMP | Microsoft
+product-sense/kindle-improvement.md | PS-IMP | Other tech
+product-sense/linkedin-jobs.md | PS-IMP | Other tech
+product-sense/m365-mobile.md | PS-DES | Microsoft
+product-sense/meta-audio-product.md | PS-DES | Meta
+product-sense/meta-fitness-app.md | PS-DES | Meta
+product-sense/meta-movie-product.md | PS-DES | Meta
+product-sense/product-for-moving-cities.md | PS-DES | Open
+product-sense/product-for-working-parents.md | PS-DES | Open
+product-sense/roommate-app.md | PS-DES | Open
+product-sense/spotify-social.md | PS-FEA | Other tech
+product-sense/theme-park-app.md | PS-DES | Open
+product-sense/whatsapp-improvement.md | PS-IMP | Meta
+product-sense/external_design-netflix-for-seniors.md | PS-IMP | Other tech
+product-sense/igoa_design-fridge-for-google.md | PS-OBJ | Google other
+product-sense/igoa_design-keyboard-for-gamers.md | PS-OBJ | Open
+product-sense/igoa_improve-fb-ads-manager.md | PS-IMP | Meta
+product-sense/igoa_improve-google-maps-for-advertisers.md | PS-IMP | Maps
+product-sense/sp_amazon-fresh-automation.md | PS-DES | Other tech
+product-sense/sp_meta-volunteering.md | PS-DES | Meta
+
+# ---------- Strategy
+google-2day/strategy/1-obsolete-product-cpo.md | ST-CMP | Open
+google-2day/strategy/2-vp-of-pixel-two-bets.md | ST-VIS | Android & Chrome
+google-2day/strategy/3-youtube-leverage-genai.md | ST-VIS | YouTube
+google-2day/strategy/4-apple-maps-win-share.md | ST-CMP | Maps
+google-2day/strategy/5-respond-to-claude-desktop.md | ST-CMP | Gemini
+google-2day/strategy/6-why-android-is-free.md | ST-WHY | Android & Chrome
+google-2day/strategy/7-youtube-music-10x.md | ST-GRO | YouTube
+google-2day/strategy/8-strategy-of-a-product-you-managed.md | ST-WHY | Open
+google-2day/strategy/9-ai-and-search-revenue.md | ST-CMP | Search
+google/strategy/android-vs-whatsapp-layer.md | ST-CMP | Android & Chrome
+google/strategy/apple-maps-vs-google-maps.md | ST-WHY | Maps
+google/strategy/autonomous-vehicle-business.md | ST-ENT | Open
+google/strategy/chrome-or-android-next.md | ST-WHY | Android & Chrome
+google/strategy/decide-what-to-build.md | ST-EXE | Open
+google/strategy/design-review-complete.md | ST-EXE | Open
+google/strategy/google-enter-grocery.md | ST-ENT | Google other
+google/strategy/grow-google-one.md | ST-GRO | Google other
+google/estimation-pricing/price-youtube-premium.md | ST-MON | YouTube
+google/estimation-pricing/profit-per-user.md | ST-MON | Open
+google/strategy/roadmap-from-zero.md | ST-EXE | Open
+strategy/sp_google-stubhub-market-entry.md | ST-ENT | Google other
+google/strategy/teleportation-launch.md | ST-ENT | Google other
+google/strategy/unlimited-geo-data.md | ST-VIS | Maps
+google/strategy/unlimited-resources.md | ST-VIS | Google other
+google/strategy/why-google-built-chrome.md | ST-WHY | Android & Chrome
+google/strategy/why-sears-failed.md | ST-WHY | Non-tech
+google/strategy/zoom-cpo-vs-teams.md | ST-CMP | Other tech
+strategy/google-cloud-10x.md | ST-GRO | Google other
+strategy/google-vs-prime-video.md | ST-ENT | YouTube
+strategy/netflix-3x-growth.md | ST-GRO | Other tech
+strategy/uber-ceo-strategy.md | ST-VIS | Other tech
+strategy/uber-eats-separate-or-combined.md | ST-EXE | Other tech
+strategy/aiwritten_prioritize-five-features.md | ST-EXE | Open
+strategy/aiwritten_roadmap-quick-wins-vs-platform.md | ST-EXE | Open
+strategy/sp_amazon-independent-retail.md | ST-WHY | Other tech
+strategy/sp_facebook-travel-market-entry.md | ST-ENT | Meta
+strategy/sp_pymk-vs-advertisement.md | ST-EXE | Meta
+
+# ---------- Metrics
+google-2day/metrics/1-spotify-podcasts-success.md | MX-SUC | Other tech
+google-2day/metrics/2-youtube-trust-and-safety-north-star.md | MX-SUC | YouTube
+google-2day/metrics/4-gemini-app-metrics.md | MX-SUC | Gemini
+google-2day/metrics/5-airport-wifi-success.md | MX-SUC | Open
+google/metrics/facebook-fundraisers-success.md | MX-SUC | Meta
+google/metrics/google-maps-success.md | MX-SUC | Maps
+google/metrics/google-search-success.md | MX-SUC | Search
+google/metrics/ml-pipeline-metrics.md | MX-SUC | Open
+google/metrics/youtube-pm-metrics.md | MX-SUC | YouTube
+google/metrics/youtube-search-success.md | MX-SUC | YouTube
+google/metrics/youtube-shorts-success.md | MX-SUC | YouTube
+metrics/facebook-dating-metrics.md | MX-SUC | Meta
+metrics/facebook-marketplace-metrics.md | MX-SUC | Meta
+metrics/facebook-reactions-vs-comments.md | MX-TRD | Meta
+metrics/facebook-shop-metrics.md | MX-GOA | Meta
+metrics/igoa_social-network-goals.md | MX-GOA | Open
+metrics/sp_facebook-events-goals.md | MX-GOA | Meta
+metrics/sp_meta-pay.md | MX-SUC | Meta
+
+# ---------- Root cause
+google-2day/metrics/3-youtube-uploads-flat-diagnose.md | RC-DRP | YouTube
+strategy/aiwritten_nsm-flat-two-quarters.md | RC-DRP | Open
+google/rca/ai-platform-signups-vs-usage.md | RC-FNL | Gemini
+google/rca/gemini-dau-drop-after-update.md | RC-DRP | Gemini
+google/rca/maps-navigation-drop.md | RC-DRP | Maps
+google/rca/qualitative-vs-quantitative.md | RC-JDG | Open
+google/rca/youtube-comments-drop-24h.md | RC-DRP | YouTube
+google/rca/youtube-comments-up-watchtime-down.md | RC-MIX | YouTube
+google/rca/youtube-watchtime-drop-ab-test.md | RC-DRP | YouTube
+rca/flipkart-carts-down.md | RC-DRP | Other tech
+rca/instagram-engagement-drop.md | RC-DRP | Meta
+rca/urbanclap-decline.md | RC-DRP | Other tech
+rca/sp_facebook-groups-usage-drop.md | RC-DRP | Meta
+rca/sp_high-acquisition-low-retention.md | RC-FNL | Open
+rca/sp_zoom-meeting-size.md | RC-MIX | Other tech
+
+# ---------- AI
+google-2day/ai/1-how-do-you-write-evals.md | AI-EVL | Open
+google-2day/ai/2-internal-ai-platform-one-metric.md | AI-PLT | Open
+google-2day/ai/3-genai-safety-consumer.md | AI-TRS | Open
+google-2day/ai/4-design-gemini-email-summarizer.md | AI-DES | Workspace
+google-2day/ai/5-how-much-should-an-agent-do-alone.md | AI-AGT | Open
+google-2day/ai/6-gemini-confident-but-wrong.md | AI-TRS | Gemini
+google-2day/ai/7-build-any-product-with-genai.md | AI-DES | Open
+google-2day/ai/8-ai-risks-to-name.md | AI-TRS | Open
+google-2day/ai/9-how-do-you-evaluate-a-model.md | AI-EVL | Open
+google-2day/ai/9b-five-levels-of-agent-autonomy.md | AI-AGT | Open
+google-2day/ai/9c-gemini-api-platform-success.md | AI-PLT | Gemini
+google-2day/ai/9d-model-got-worse-after-update.md | AI-PLT | Gemini
+google/ai/eval-framework-support-agent.md | AI-EVL | Open
+google/ai/explain-rag.md | AI-SYS | Open
+google/rca/genai-keep-or-kill.md | AI-BIZ | Open
+google/ai/how-gemini-responds.md | AI-SYS | Gemini
+ai-first/agentic-design-personal-finance-agent.md | AI-AGT | Open
+ai-first/agentic-tool-failures-and-hitl.md | AI-AGT | Open
+ai-first/design-ai-first-email-client.md | AI-DES | Open
+ai-first/design-ai-for-doctors-patient-visits.md | AI-DES | Open
+ai-first/design-ai-travel-planner.md | AI-DES | Open
+ai-first/design-ai-tutor-for-high-schoolers.md | AI-DES | Open
+ai-first/design-spotify-agentic-support-sp.md | AI-AGT | Other tech
+ai-first/improve-copilot-chat.md | AI-DES | Microsoft
+ai-first/improve-google-ai-overviews.md | AI-DES | Search
+ai-first/metrics-ai-agent-success.md | AI-MET | Open
+ai-first/metrics-ai-coding-assistant.md | AI-MET | Open
+ai-first/metrics-chatgpt-search-sp.md | AI-MET | Other tech
+ai-first/metrics-retention-for-ai-products.md | AI-MET | Open
+ai-first/rca-copilot-summarize-quality-drop.md | AI-EVL | Microsoft
+ai-first/strategy-ai-vs-rules.md | AI-BIZ | Open
+ai-first/strategy-build-vs-buy-foundation-model.md | AI-BIZ | Open
+ai-first/strategy-pricing-ai-feature.md | AI-BIZ | Open
+ai-first/trust-eval-strategy-for-legal-ai.md | AI-EVL | Open
+ai-first/trust-hallucination-rate-spike.md | AI-TRS | Open
+
+# ---------- Favorite products
+google-2day/favorite-products/1-products-you-use-every-day.md | FP-LOV | Open
+google-2day/favorite-products/2-two-or-three-products-you-love.md | FP-LOV | Open
+google-2day/favorite-products/3-wispr-flow.md | FP-LOV | Other tech
+google-2day/favorite-products/4-airpods-pro.md | FP-LOV | Other tech
+google-2day/favorite-products/5-a-tech-product-you-hate.md | FP-HAT | Other tech
+google-2day/favorite-products/6-a-non-tech-product-you-love.md | FP-LOV | Non-tech
+google-2day/favorite-products/7-a-non-tech-product-you-hate.md | FP-HAT | Non-tech
+google-2day/favorite-products/8-favorite-product-metrics-and-strategy.md | FP-FOL | Open
+google-2day/favorite-products/9-six-engineers-six-months.md | FP-FOL | Open
+google/your-product/10x-duolingo.md | FP-FOL | Other tech
+google/your-product/favorite-product-granola.md | FP-LOV | Other tech
+google/your-product/improve-uber.md | FP-FOL | Other tech
+google/your-product/what-makes-a-great-product.md | FP-FOL | Open
+favorite-products/airmeet.md | FP-LOV | Other tech
+favorite-products/amazon-kindle.md | FP-LOV | Other tech
+favorite-products/bcd-diving-gear.md | FP-LOV | Non-tech
+favorite-products/google-cloud-platform.md | FP-LOV | Google other
+favorite-products/google-maps.md | FP-LOV | Maps
+favorite-products/m365-copilot.md | FP-LOV | Microsoft
+favorite-products/meta-muse.md | FP-LOV | Meta
+favorite-products/notebooklm.md | FP-LOV | Gemini
+favorite-products/notion.md | FP-LOV | Other tech
+favorite-products/travel-cubes.md | FP-LOV | Non-tech
+favorite-products/sp_grammarly-vs-word.md | FP-LOV | Other tech
+
+# ---------- Estimation
+google/estimation-pricing/apps-in-play-store.md | ES-CNT | Android & Chrome
+google/estimation-pricing/cost-to-run-youtube-per-day.md | ES-CST | YouTube
+google/estimation-pricing/high-end-speaker-market.md | ES-MKT | Google other
+google/estimation-pricing/hours-lost-to-traffic.md | ES-CNT | Open
+google/estimation-pricing/skyscraper-elevators.md | ES-CNT | Open
+guesstimates/gas-stations-in-us.md | ES-CNT | Open
+guesstimates/google-pixel-storage.md | ES-CST | Android & Chrome
+guesstimates/paint-market-us.md | ES-MKT | Non-tech
+guesstimates/piano-tuners-in-chicago.md | ES-CNT | Open
+guesstimates/time-at-stop-lights.md | ES-CNT | Open
+guesstimates/uber-rides-per-day-nyc.md | ES-CNT | Other tech
+
+# ---------- Technical
+google/technical/connect-sql-databases.md | TE-HOW | Open
+google/technical/design-newsfeed.md | TE-SYS | Open
+google/technical/design-payment-system.md | TE-SYS | Open
+google/technical/how-google-docs-works.md | TE-HOW | Workspace
+google/technical/how-maps-computes-eta.md | TE-HOW | Maps
+google/technical/url-to-page.md | TE-HOW | Open
+google/technical/what-happens-google-search.md | TE-HOW | Search
+google/technical/what-is-devops.md | TE-HOW | Open
+google/estimation-pricing/ztest-ttest-ab-system.md | TE-DAT | Open
