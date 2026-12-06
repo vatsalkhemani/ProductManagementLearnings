@@ -8,8 +8,8 @@ This is my attempt at putting the resources in one place and writing
 them in plain language. Frameworks for design, prioritization, metrics,
 GTM, and the AI-first overlay that's actually changing the job.
 
-The public site does not include practice cases. Those stay in a
-local-only variant for interview prep.
+The public site does not include practice cases. Those stay private
+for interview prep.
 
 **Live at [pmzerotoone.netlify.app](https://pmzerotoone.netlify.app)**
 
@@ -22,11 +22,12 @@ local-only variant for interview prep.
 
 ## Files
 
-- `pm-hub-public.html` — the deployed public site
-- `pm-hub.html` — local variant with practice cases (97 worked answers)
-- `frameworks/` — framework deep dives
-- `reference/` — cheat sheets and overlay docs
-- `practice/` — case answers (kept local)
+- `pm-hub-public.html`: the deployed public site
+- `frameworks/`: framework deep dives
+- `reference/`: cheat sheets and overlay docs
+- `_make_public.py`: builds `pm-hub-public.html` from the private hub, stripping everything private
+
+Practice answers and the full hub with them are kept private and are not in this repo.
 
 ## Local
 
